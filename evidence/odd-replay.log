@@ -1,0 +1,24 @@
+Exhaustive branch cover: 459 leaves
+verified 20
+verified 40
+verified 60
+verified 80
+verified 100
+verified 120
+verified 140
+verified 160
+verified 180
+verified 200
+verified 220
+verified 240
+verified 260
+verified 280
+verified 300
+verified 320
+verified 340
+verified 360
+verified 380
+verified 400
+verified 420
+verified 440
+VERIFIED: 459 leaves exclude every odd score >=57191.

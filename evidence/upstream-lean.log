@@ -1,0 +1,27 @@
+OMAStatements/S_oeis_a261177.lean:29:8: warning: declaration uses `sorry`
+Checking DelacorteDivisorVariance
+'DelacorteVariance.divisor_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteVariance.via_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteVariance.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteVariance.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DelacorteSevenScore
+'DelacorteSeven.weights_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSeven.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSeven.upstream_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DelacorteSevenCoupled
+'DelacorteSevenPrice.seven_upper_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.upper_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.Blocks.joint14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.Blocks.joint11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.seven_upper_coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.upper_coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenPrice.upper_of_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DelacorteSevenResidual
+'DelacorteSevenResidual.six_label_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenResidual.upper_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DelacorteSevenTwelve
+'DelacorteSevenTwelve.new_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenTwelve.upper_with_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DelacorteSevenCertified
+'DelacorteSevenTwelve.upper_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DelacorteSevenTwelve.upper_seven' depends on axioms: [propext, Classical.choice, Quot.sound]

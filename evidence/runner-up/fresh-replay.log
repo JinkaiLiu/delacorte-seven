@@ -1,0 +1,25 @@
+Witness scores 57192 and 57190 verified.
+anchor 1/21 nodes 10 boards 0
+anchor 2/21 nodes 17 boards 0
+anchor 3/21 nodes 27 boards 0
+anchor 4/21 nodes 34 boards 0
+anchor 5/21 nodes 56 boards 0
+anchor 6/21 nodes 19540404 boards 2
+anchor 7/21 nodes 19540509 boards 2
+anchor 8/21 nodes 19555395 boards 2
+anchor 9/21 nodes 26919301 boards 2
+anchor 10/21 nodes 26919931 boards 2
+anchor 11/21 nodes 27637890 boards 2
+anchor 12/21 nodes 27637892 boards 2
+anchor 13/21 nodes 27637899 boards 2
+anchor 14/21 nodes 27637989 boards 2
+anchor 15/21 nodes 27964724 boards 2
+anchor 16/21 nodes 27964729 boards 2
+anchor 17/21 nodes 27996575 boards 2
+anchor 18/21 nodes 28270883 boards 2
+anchor 19/21 nodes 28270893 boards 2
+anchor 20/21 nodes 28270903 boards 2
+anchor 21/21 nodes 28272275 boards 2
+gcd classes [[1, 29, 31, 37, 41, 43, 47], [5, 25], [7, 49], [9, 27], [16, 32]]
+normalized orientations 8 labeled orbit size 645120
+Both census leaves belong to the archived board's orbit.

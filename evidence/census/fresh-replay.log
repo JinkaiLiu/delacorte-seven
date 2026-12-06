@@ -1,0 +1,25 @@
+57192
+anchor 1/21 nodes 10 boards 0
+anchor 2/21 nodes 17 boards 0
+anchor 3/21 nodes 27 boards 0
+anchor 4/21 nodes 34 boards 0
+anchor 5/21 nodes 56 boards 0
+anchor 6/21 nodes 19539408 boards 2
+anchor 7/21 nodes 19539513 boards 2
+anchor 8/21 nodes 19554399 boards 2
+anchor 9/21 nodes 26918134 boards 2
+anchor 10/21 nodes 26918764 boards 2
+anchor 11/21 nodes 27636704 boards 2
+anchor 12/21 nodes 27636706 boards 2
+anchor 13/21 nodes 27636713 boards 2
+anchor 14/21 nodes 27636803 boards 2
+anchor 15/21 nodes 27963538 boards 2
+anchor 16/21 nodes 27963543 boards 2
+anchor 17/21 nodes 27995389 boards 2
+anchor 18/21 nodes 28269603 boards 2
+anchor 19/21 nodes 28269613 boards 2
+anchor 20/21 nodes 28269623 boards 2
+anchor 21/21 nodes 28270995 boards 2
+gcd classes [[1, 29, 31, 37, 41, 43, 47], [5, 25], [7, 49], [9, 27], [16, 32]]
+normalized orientations 8 labeled orbit size 645120
+Both census leaves belong to the archived board's orbit.
